@@ -946,3 +946,37 @@ body.ops-tab-hidden .ops-moving-icon { animation-play-state:paused!important; }
  .world-dock,.login-card,.ops-stop { transition:none!important; }
  .ops-moving-icon { animation:none!important; }
 }
+
+/* Subtle hover adjustments only — all existing styles and functionality retained */
+button.primary:hover {
+    background: color-mix(in srgb, var(--accent) 94%, white 6%) !important;
+}
+
+.nav:hover:not(.active) {
+    background: color-mix(in srgb, var(--surface2) 28%, transparent);
+    color: var(--text);
+}
+
+tr:hover td {
+    background: color-mix(in srgb, var(--surface2) 18%, var(--surface));
+}
+
+body[data-theme="sea"] tr:hover td {
+    background: color-mix(in srgb, var(--surface2) 18%, var(--surface));
+}
+
+body[data-theme="minimal"] tr:hover td {
+    background: color-mix(in srgb, var(--surface2) 18%, var(--surface));
+}
+
+body[data-theme="flat"] tr:hover td {
+    background: color-mix(in srgb, var(--surface2) 18%, var(--surface));
+}
+
+body[data-theme="brutal"] tr:hover td {
+    background: color-mix(in srgb, var(--surface2) 18%, var(--surface));
+}
+
+.world-control:hover {
+    border-color: color-mix(in srgb, var(--orange) 45%, var(--line));
+}
